@@ -8,8 +8,7 @@ It acts as a **digital city companion**, allowing users to explore what’s happ
 
 ## 🚀 Live Demo
 
-🔗 *Add your deployed Lovable link here*
-
+https://citylifepk.lovable.app
 ---
 
 ## 🎯 Problem Statement
@@ -161,13 +160,4 @@ User opens CityLife PK → selects city → explores map and cards → applies f
 * Event reminders & calendar integration
 
 ---
-
-## 💡 Reflection
-
-I built **CityLife PK** to solve a real, everyday problem: **missing events and good deals simply because information is scattered**.
-
-This project went through multiple iterations on Lovable. Early versions focused on UI, while later versions emphasized real functionality—search, filters, categories, cities, and map integration. Each iteration helped turn a visual idea into a realistic, usable MVP.
-
-CityLife PK represents my approach to building **practical, user-centered products** using modern tools.
-
 
