@@ -1,0 +1,173 @@
+# 🌆 CityLife PK
+
+CityLife PK is a **map-based city discovery web application** that helps users in Pakistan find **local events, workshops, meetups, sports activities, and restaurant buffet deals** in one centralized platform.
+
+It acts as a **digital city companion**, allowing users to explore what’s happening around them, plan their weekends, and never miss exciting events or good food deals.
+
+---
+
+## 🚀 Live Demo
+
+🔗 *Add your deployed Lovable link here*
+
+---
+
+## 🎯 Problem Statement
+
+In Pakistan, information about events and restaurant deals is:
+
+* Scattered across social media (Facebook, Instagram, WhatsApp groups)
+* Poorly organized and hard to search
+* Not location-aware or map-based
+* Difficult to compare (prices, ratings, categories)
+
+As a result, people:
+
+* Miss tech events, workshops, and sports activities
+* Don’t discover good buffet deals on time
+* Waste time searching multiple platforms
+
+**CityLife PK solves this by bringing everything into one clean, map-first experience.**
+
+---
+
+## ✨ Key Features
+
+### 🗺️ Map-Based Discovery
+
+* Interactive map showing:
+
+  * 🎉 Events
+  * 🍽️ Restaurant & buffet deals
+* Click marker → highlight card
+* Click card → center map on location
+
+### 🔍 Smart Search
+
+* Real-time search across:
+
+  * Events
+  * Restaurants
+  * Categories (Tech, Sports, Buffet, etc.)
+  * Cities
+
+### 🎯 Advanced Filters
+
+* Filter by:
+
+  * City
+  * Category
+  * Event / Restaurant type
+  * Price range
+  * Rating
+
+### 🏷️ Rich Categories
+
+**Event Categories**:
+
+* Tech Events
+* Sports Events
+* Workshops
+* Meetups
+* Seminars
+* Cultural Events
+* Startup & Business
+* Education & Career
+* Health & Fitness
+
+**Restaurant / Deal Categories**:
+
+* Buffet Deals
+* Hi-Tea Buffets
+* BBQ Buffets
+* Desi Food
+* Fast Food
+* Chinese
+* Continental
+* Café & Desserts
+
+### ⭐ Favorites
+
+* Save events and deals
+* Favorites stored in `localStorage`
+* Persist after page refresh
+
+### 📱 Responsive Design
+
+* Fully responsive
+* Optimized for mobile, tablet, and desktop
+
+---
+
+## 🌍 Supported Cities
+
+CityLife PK currently supports multiple major cities across Pakistan, including:
+
+* Karachi
+* Lahore
+* Islamabad
+* Rawalpindi
+* Faisalabad
+* Multan
+* Peshawar
+* Quetta
+* Hyderabad
+* Sukkur
+* Sialkot
+* Gujranwala
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js
+* **State Management:** React Hooks (`useState`, `useMemo`, `useEffect`)
+* **Maps:** Google Maps API / OpenStreetMap (Leaflet)
+* **Data Storage:** In-app JSON / JavaScript data (MVP)
+* **Favorites Persistence:** localStorage
+* **UI Generation:** Lovable
+
+---
+
+## 🧠 Architecture Overview
+
+* Central data source for events and restaurants
+* Unified filtering and search logic
+* Map markers bound directly to filtered results
+* Reusable components:
+
+  * Navbar
+  * Cards
+  * Filters
+  * Map
+
+---
+
+## 🧪 How It Works (User Flow)
+
+User opens CityLife PK → selects city → explores map and cards → applies filters (Tech Events / Buffets / Sports) → searches by interest → views details → saves favorites → plans day or weekend easily.
+
+---
+
+## 📌 Project Status
+
+✅ MVP Completed
+🔄 Future enhancements planned:
+
+* Backend integration (Firebase)
+* Real-time event fetching
+* Push notifications
+* User accounts
+* Event reminders & calendar integration
+
+---
+
+## 💡 Reflection
+
+I built **CityLife PK** to solve a real, everyday problem: **missing events and good deals simply because information is scattered**.
+
+This project went through multiple iterations on Lovable. Early versions focused on UI, while later versions emphasized real functionality—search, filters, categories, cities, and map integration. Each iteration helped turn a visual idea into a realistic, usable MVP.
+
+CityLife PK represents my approach to building **practical, user-centered products** using modern tools.
+
+
